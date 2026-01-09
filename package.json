@@ -1,0 +1,14 @@
+{
+  "name": "saipos-sefaz-monitor",
+  "version": "1.1.0",
+  "type": "module",
+  "description": "Monitor de instabilidades da SEFAZ com notificações via Discord",
+  "main": "src/Program.js",
+  "scripts": {
+    "start": "node src/Program.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.0",
+    "dotenv": "^16.4.0"
+  }
+}
